@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:text="Convertisseur de devises"
+            android:textSize="24sp" />
+
+        <EditText
+            android:id="@+id/montant"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:hint="Montant en drham"
+            android:inputType="numberDecimal"
+            android:maxLength="12" />
+
+        <Button
+            android:id="@+id/btnConvertir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Convertir" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Euro"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/resultatEuro"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 EUR"
+                android:textSize="24sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dollar américain"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/resultatDollar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 USD"
+                android:textSize="24sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Livre sterling"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/resultatLivre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 GBP"
+                android:textSize="24sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Yen japonais"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/resultatYen"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 JPY"
+                android:textSize="24sp" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>
